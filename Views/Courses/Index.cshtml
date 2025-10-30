@@ -1,0 +1,33 @@
+@model IEnumerable<CollageSphere.Models.Course>
+@{
+    ViewData["Title"] = "Courses";
+}
+
+<div class="d-flex justify-content-between align-items-center mb-3">
+    <h2>Courses</h2>
+    <a class="btn btn-primary" href="/Courses/Create">Create New</a>
+</div>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Title</th>
+            <th>Credits</th>
+            <th>Department</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach(var c in Model) {
+    <tr>
+        <td>@c.Title</td>
+        <td>@c.Credits</td>
+        <td>@c.Department?.Name</td>
+        <td>
+            <a class="btn btn-sm btn-warning" href="/Courses/Edit/@c.CourseId">Edit</a>
+            <a class="btn btn-sm btn-danger" href="/Courses/Delete/@c.CourseId">Delete</a>
+        </td>
+    </tr>
+}
+    </tbody>
+</table>

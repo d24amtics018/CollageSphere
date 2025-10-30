@@ -1,0 +1,67 @@
+@{
+    ViewData["Title"] = "Home";
+}
+
+<div class="text-center mb-4">
+    <h1>@ViewData["Greeting"]!</h1>
+    <p class="lead">@TempData["Welcome"]</p>
+    <p>Welcome to <strong>@ViewBag.CollegeName</strong> Management Portal</p>
+</div>
+
+<hr class="my-4" />
+
+<h3 class="mb-4">Quick Access</h3>
+
+<div class="row g-3">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Departments</h5>
+                <p class="card-text">Manage college departments</p>
+                <a href="/Departments" class="btn btn-primary">View</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Courses</h5>
+                <p class="card-text">Browse course offerings</p>
+                <a href="/Courses" class="btn btn-primary">View</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Faculty</h5>
+                <p class="card-text">View faculty members</p>
+                <a href="/Faculty" class="btn btn-primary">View</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-3 mt-2">
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Students</h5>
+                <p class="card-text">Manage student records</p>
+                <a href="/Students" class="btn btn-primary">View</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="col-md-6">
+        <div class="card">
+            <div class="card-body text-center">
+                <h5 class="card-title">Events</h5>
+                <p class="card-text">View college events</p>
+                <a href="/Events" class="btn btn-primary">View</a>
+            </div>
+        </div>
+    </div>
+</div>
